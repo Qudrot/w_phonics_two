@@ -38,6 +38,7 @@ class CustomTextField extends StatelessWidget {
         focusColor: Colors.white,
         
       ),
+      style: TextStyle(color: Colors.white),
       cursorColor: Colors.white,
       
     );
